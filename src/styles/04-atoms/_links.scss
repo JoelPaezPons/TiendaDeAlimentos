@@ -1,0 +1,18 @@
+@use '../03-tokens/' as tokens;
+@use '../02-tools/' as tools;
+
+.link-text {
+    display: inline-flex;
+    align-items: center;
+    gap: #{tools.px-to-rem(8px)};
+    color: var(--color-blue);
+    font-size: var(--font-size-14);
+    text-decoration: underline;
+
+}
+
+.link-arrow {
+    width: #{tools.px-to-rem(18px)};
+    height: auto;
+
+}

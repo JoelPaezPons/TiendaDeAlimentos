@@ -1,0 +1,40 @@
+@use '../02-tools/functions' as tools;
+
+.btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: #{tools.px-to-rem(8px)};
+
+    &--dark {
+        background-color: var(--color-black);
+        color: var(--color-white);
+        padding: #{tools.px-to-rem(14px)} #{tools.px-to-rem(16px)};
+        min-height: #{tools.px-to-rem(48px)};
+        border-radius: #{tools.px-to-rem(4px)};
+    }
+
+    &--primary {
+        background-color: var(--color-brown);
+        color: var(--color-white);
+        font-size: var(--font-size-16);
+        padding: #{tools.px-to-rem(16px)};
+        border-radius: #{tools.px-to-rem(4px)};
+    }
+}
+
+.btn--header {
+    background-color: var(--color-black);
+    color: var(--color-white);
+    padding: #{tools.px-to-rem(14px)} #{tools.px-to-rem(16px)};
+    min-height: #{tools.px-to-rem(48px)};
+    border-radius: #{tools.px-to-rem(4px)};
+}
+
+.btn-filter.is-active {
+    background-color: var(--color-black);
+    color: var(--color-white);
+}
+
+
+

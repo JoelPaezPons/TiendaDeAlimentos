@@ -1,0 +1,14 @@
+@use '../02-tools/functions' as tools;
+
+.cart-item {
+    display: flex;
+}
+
+.cart-item__button {
+    margin-left: auto;
+}
+
+.cart-item__image {
+    height: #{tools.px-to-rem(150px)};
+    width: #{tools.px-to-rem(130px)};
+}

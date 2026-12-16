@@ -1,0 +1,49 @@
+@use '../02-tools/functions' as tools;
+
+.cart-summary {
+    display: flex;
+    flex-direction: column;
+    gap: #{tools.px-to-rem(16px)};
+    width: 100%;
+    max-width: #{tools.px-to-rem(450px)};
+    padding: #{tools.px-to-rem(16px)};
+    background-color: var(--color-low-grey);
+    border: 1px solid var(--color-black);
+    border-radius: #{tools.px-to-rem(4px)};
+
+
+    &__units {
+        font-size: #{tools.px-to-rem(16px)};
+    }
+
+     &__total {
+        font-size: #{tools.px-to-rem(24px)};
+    }
+
+    &__field {
+        display: flex;
+        flex-direction: column;
+        gap: #{tools.px-to-rem(8px)};
+    }
+
+    &__label {
+        font-size: #{tools.px-to-rem(16px)};
+    }
+
+    &__input {
+        width: 100%;
+        min-height: #{tools.px-to-rem(48px)};
+        padding: #{tools.px-to-rem(12px)};
+        background-color: var(--color-white);
+        border: 1px solid var(--color-black);
+        border-radius: #{tools.px-to-rem(4px)};
+        font-size: var(--font-size-14);
+    }
+
+    &__button {
+        width: 100%;
+    }
+}
+
+        
+        

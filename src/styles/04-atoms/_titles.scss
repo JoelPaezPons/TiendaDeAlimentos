@@ -1,0 +1,24 @@
+@use '../03-tokens/' as tokens;
+
+.title {
+    font-weight: var(--font-weight-bold);
+    line-height: 1.2;
+
+    &--page {
+        font-size: var(--font-size-38);
+    }
+
+    &--subtitle {
+        font-size: var(--font-size-28);
+    }
+}
+
+.title-page {
+    font-size: var(--font-size-38);
+}
+
+.title-page-subtitle {
+    font-size: var(--font-size-28);
+}
+
+
