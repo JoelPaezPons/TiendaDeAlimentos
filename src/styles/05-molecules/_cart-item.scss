@@ -2,13 +2,43 @@
 
 .cart-item {
     display: flex;
-}
+    align-items: flex-start;
+    gap: #{tools.px-to-rem(16px)};
 
-.cart-item__button {
-    margin-left: auto;
-}
+    &__image {
+        flex-shrink: 0;
+        width: #{tools.px-to-rem(130px)};
+        height: #{tools.px-to-rem(150px)};
+        object-fit: contain;
+        background-color: var(--color-white);
+        border: 1px solid var(--color-brown);
+        border-radius: #{tools.px-to-rem(4px)};
+    }
 
-.cart-item__image {
-    height: #{tools.px-to-rem(150px)};
-    width: #{tools.px-to-rem(130px)};
+    &__info {
+        display: flex;
+        flex-direction: column;
+        gap: #{tools.px-to-rem(8px)};
+    }
+
+    &__title {
+        font-size: #{tools.px-to-rem(20px)};
+    }
+
+    &__price {
+        font-size: var(--font-size-14);
+    }
+
+    &__button {
+        margin-left: auto;
+        flex-shrink: 0;
+    }
+
+     &--danger {
+        background-color: var(--color-red);
+        color: var(--color-white);
+        font-size: var(--font-size-14);
+        padding: #{tools.px-to-rem(8px)} #{tools.px-to-rem(16px)};
+        border-radius: #{tools.px-to-rem(4px)};
+    }
 }
